@@ -1,0 +1,9 @@
+.lake/
+examples/__pycache__/
+examples/regenerated.json
+
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.py[cod]

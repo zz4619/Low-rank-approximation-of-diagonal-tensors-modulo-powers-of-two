@@ -1,0 +1,6 @@
+name = "traceProofs"
+version = "1.0.0"
+defaultTargets = ["TraceProofs"]
+
+[[lean_lib]]
+name = "TraceProofs"
